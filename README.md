@@ -1,2 +1,1 @@
-# Omni-Health-Sec
-OmniHealth is a healthcare organization whose most critical information assets include electronic protected health information (ePHI), patient-management systems, electronic health records (EHRs), clinical applications, identity and authentication infrastructure, network infrastructure, backups, medical devices, business and financial information. 
+OmniHealth Security is a healthcare cybersecurity project focused on protecting patient data and critical systems. It includes risk assessments, encryption, security policies, physical controls, and hands-on Wazuh and Snort labs to improve security, patient privacy, and compliance.
